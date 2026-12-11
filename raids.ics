@@ -1,0 +1,400 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Raid Events
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:9vN2himnj0bFL0PttTUn6
+SUMMARY:Mega Slowbro in Mega Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261202T060000
+DTEND:20261208T220000
+DESCRIPTION:Bosses: Mega Slowbro\nPotential Shinies: Slowbro\, Mega Slowbro
+URL:https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_080_51.png" alt="Mega Slowbro"/>      </
+	div>    </figure>            <figure>      <figcaption><b>Potential Shinie
+	s: </b></figcaption>      <div style="display: flex; justify-content: spac
+	e-between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/as
+	sets/img/pokemon_icons/pokemon_icon_080_00_shiny.png" alt="Slowbro"/>&nbsp
+	;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_
+	080_51_shiny.png" alt="Mega Slowbro"/>      </div>    </figure>      <p>Se
+	e also: <a href="https://leekduck.com/events/mega-slowbro-in-mega-raids-de
+	cember-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:4AAcqvn8KJ-FEmft2CQz7
+SUMMARY:Regidrago in 5-star Raid Battles
+DTSTAMP:20261211T213945Z
+DTSTART:20261202T060000
+DTEND:20261208T220000
+DESCRIPTION:Bosses: Regidrago\nPotential Shinies: Regidrago
+URL:https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2
+	026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pm895.icon.png" alt="Regidrago"/>      </div>    </fi
+	gure>            <figure>      <figcaption><b>Potential Shinies: </b></fig
+	caption>      <div style="display: flex; justify-content: space-between; f
+	lex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/img/pok
+	emon_icons/pm895.s.icon.png" alt="Regidrago"/>      </div>    </figure>   
+	   <p>See also: <a href="https://leekduck.com/events/regidrago-in-5-star-r
+	aid-battles-december-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:YZkMOusbUtlljjkqbd6I1
+SUMMARY:Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, Regie
+	leki\, and Regidrago Raid Hour
+DTSTAMP:20261211T213945Z
+DTSTART:20261209T180000
+DTEND:20261209T190000
+URL:https://leekduck.com/events/raidhour20261209/
+CATEGORIES:raid-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/raidhour.jpg" alt="Latias, Latios, Heatran, Cobalion, Terrakion, Vi
+	rizion, Regieleki, and Regidrago Raid Hour"/><p>See also: <a href="https:/
+	/leekduck.com/events/raidhour20261209/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:2pOH-jKEdXQuK-kOlgsy4
+SUMMARY:Mega Gengar in Mega Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261209T060000
+DTEND:20261215T220000
+DESCRIPTION:Bosses: Mega Gengar\nPotential Shinies: Gengar\, Mega Gengar
+URL:https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_094_51.png" alt="Mega Gengar"/>      </d
+	iv>    </figure>            <figure>      <figcaption><b>Potential Shinies
+	: </b></figcaption>      <div style="display: flex; justify-content: space
+	-between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/ass
+	ets/img/pokemon_icons/pokemon_icon_094_00_shiny.png" alt="Gengar"/>&nbsp;<
+	img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_09
+	4_51_shiny.png" alt="Mega Gengar"/>      </div>    </figure>      <p>See a
+	lso: <a href="https://leekduck.com/events/mega-gengar-in-mega-raids-decemb
+	er-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:sg0yka4OCihyr3XJ5K_13
+SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
+DTSTAMP:20261211T213945Z
+DTSTART:20261209T060000
+DTEND:20261215T220000
+DESCRIPTION:Bosses: Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Viri
+	zion\, Regieleki\, Regidrago\nPotential Shinies: Latias\, Latios\, Heatran
+	\, Cobalion\, Terrakion\, Virizion\, Regieleki\, Regidrago
+URL:https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
+	attles-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_380_00.png" alt="Latias"/>&nbsp;<img src
+	="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.pn
+	g" alt="Latios"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokem
+	on_icons/pokemon_icon_485_00.png" alt="Heatran"/>&nbsp;<img src="https://c
+	dn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png" alt="Cob
+	alion"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/
+	pokemon_icon_639_00.png" alt="Terrakion"/>&nbsp;<img src="https://cdn.leek
+	duck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png" alt="Virizion"/
+	>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.i
+	con.png" alt="Regieleki"/>&nbsp;<img src="https://cdn.leekduck.com/assets/
+	img/pokemon_icons/pm895.icon.png" alt="Regidrago"/>      </div>    </figur
+	e>            <figure>      <figcaption><b>Potential Shinies: </b></figcap
+	tion>      <div style="display: flex; justify-content: space-between; flex
+	-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/img/pokemo
+	n_icons/pokemon_icon_380_00_shiny.png" alt="Latias"/>&nbsp;<img src="https
+	://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png
+	" alt="Latios"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemo
+	n_icons/pokemon_icon_485_00_shiny.png" alt="Heatran"/>&nbsp;<img src="http
+	s://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.pn
+	g" alt="Cobalion"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pok
+	emon_icons/pokemon_icon_639_00_shiny.png" alt="Terrakion"/>&nbsp;<img src=
+	"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shi
+	ny.png" alt="Virizion"/>&nbsp;<img src="https://cdn.leekduck.com/assets/im
+	g/pokemon_icons/pm894.s.icon.png" alt="Regieleki"/>&nbsp;<img src="https:/
+	/cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png" alt="Regidrag
+	o"/>      </div>    </figure>      <p>See also: <a href="https://leekduck.
+	com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026
+	/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:YR0oy-kdJL39aAY_8vBAE
+SUMMARY:Ho-Oh Raid Hour
+DTSTAMP:20261211T213945Z
+DTSTART:20261216T180000
+DTEND:20261216T190000
+URL:https://leekduck.com/events/raidhour20261216/
+CATEGORIES:raid-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/raidhour.jpg" alt="Ho-Oh Raid Hour"/><p>See also: <a href="https://
+	leekduck.com/events/raidhour20261216/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:cKTDiu3LVUl14FRlDm1SA
+SUMMARY:Clone Special Raid Day
+DTSTAMP:20261211T213945Z
+DTSTART:20261219T000000
+DTEND:20261219T235900
+URL:https://leekduck.com/events/clone-special-raid-day-2026/
+CATEGORIES:raid-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-sp
+	ecial-raid-day-2026.jpg" alt="Clone Special Raid Day"/><p>See also: <a hre
+	f="https://leekduck.com/events/clone-special-raid-day-2026/">Leek Duck</a>
+	</p>
+END:VEVENT
+BEGIN:VEVENT
+UID:x4M-xgC-gscNxJ4hvgxWf
+SUMMARY:Ho-Oh in 5-star Raid Battles
+DTSTAMP:20261211T213945Z
+DTSTART:20261216T060000
+DTEND:20261222T220000
+DESCRIPTION:Bosses: Ho-Oh\nPotential Shinies: Ho-Oh
+URL:https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_250_00.png" alt="Ho-Oh"/>      </div>   
+	 </figure>            <figure>      <figcaption><b>Potential Shinies: </b>
+	</figcaption>      <div style="display: flex; justify-content: space-betwe
+	en; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/im
+	g/pokemon_icons/pokemon_icon_250_00_shiny.png" alt="Ho-Oh"/>      </div>  
+	  </figure>      <p>See also: <a href="https://leekduck.com/events/ho-oh-i
+	n-5-star-raid-battles-december-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:rKRAj2CU2RYtx-WzUxweJ
+SUMMARY:Mega Skarmory in Mega Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261216T060000
+DTEND:20261222T220000
+DESCRIPTION:Bosses: Mega Skarmory\nPotential Shinies: Skarmory\, Mega Skarm
+	ory
+URL:https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/Mega%20Skarmory.png" alt="Mega Skarmory"/>      </div
+	>    </figure>            <figure>      <figcaption><b>Potential Shinies: 
+	</b></figcaption>      <div style="display: flex; justify-content: space-b
+	etween; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asset
+	s/img/pokemon_icons/pokemon_icon_227_00_shiny.png" alt="Skarmory"/>&nbsp;<
+	img src="https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20
+	Skarmory.png" alt="Mega Skarmory"/>      </div>    </figure>      <p>See a
+	lso: <a href="https://leekduck.com/events/mega-skarmory-in-mega-raids-dece
+	mber-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:C_jnQmZ6v0KK7v4PhyBf6
+SUMMARY:Lugia Raid Hour
+DTSTAMP:20261211T213945Z
+DTSTART:20261223T180000
+DTEND:20261223T190000
+URL:https://leekduck.com/events/raidhour20261223/
+CATEGORIES:raid-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/raidhour.jpg" alt="Lugia Raid Hour"/><p>See also: <a href="https://
+	leekduck.com/events/raidhour20261223/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:o-jNAttMi3Tait0cCZviN
+SUMMARY:Lugia in 5-star Raid Battles
+DTSTAMP:20261211T213945Z
+DTSTART:20261223T060000
+DTEND:20261229T220000
+DESCRIPTION:Bosses: Lugia\nPotential Shinies: Lugia
+URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_249_00.png" alt="Lugia"/>      </div>   
+	 </figure>            <figure>      <figcaption><b>Potential Shinies: </b>
+	</figcaption>      <div style="display: flex; justify-content: space-betwe
+	en; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/im
+	g/pokemon_icons/pokemon_icon_249_00_shiny.png" alt="Lugia"/>      </div>  
+	  </figure>      <p>See also: <a href="https://leekduck.com/events/lugia-i
+	n-5-star-raid-battles-december-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:xEW_Hzf6NESXKHuB3g76t
+SUMMARY:Mega Glalie in Mega Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261223T060000
+DTEND:20261229T220000
+DESCRIPTION:Bosses: Mega Glalie\nPotential Shinies: Glalie\, Mega Glalie
+URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pm362.fMEGA.icon.png" alt="Mega Glalie"/>      </div>
+	    </figure>            <figure>      <figcaption><b>Potential Shinies: <
+	/b></figcaption>      <div style="display: flex; justify-content: space-be
+	tween; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets
+	/img/pokemon_icons/pokemon_icon_362_00_shiny.png" alt="Glalie"/>&nbsp;<img
+	 src="https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon
+	.png" alt="Mega Glalie"/>      </div>    </figure>      <p>See also: <a hr
+	ef="https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/">
+	Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:vDIde4Ihvas1mhkxji3qZ
+SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
+	 (Therian Forme) Raid Hour
+DTSTAMP:20261211T213945Z
+DTSTART:20261230T180000
+DTEND:20261230T190000
+URL:https://leekduck.com/events/raidhour20261230/
+CATEGORIES:raid-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/raidhour.jpg" alt="Tornadus (Therian Forme), Thundurus (Therian For
+	me), and Landorus (Therian Forme) Raid Hour"/><p>See also: <a href="https:
+	//leekduck.com/events/raidhour20261230/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:udS-6yEnYku6eG-zsmUZq
+SUMMARY:Shadow Dialga in Shadow Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261202T060000
+DTEND:20270105T220000
+DESCRIPTION:Bosses: Dialga\nPotential Shinies: Dialga
+URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026
+	/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_483_00.png" alt="Dialga"/>      </div>  
+	  </figure>            <figure>      <figcaption><b>Potential Shinies: </b
+	></figcaption>      <div style="display: flex; justify-content: space-betw
+	een; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/i
+	mg/pokemon_icons/pokemon_icon_483_00_shiny.png" alt="Dialga"/>      </div>
+	    </figure>      <p>See also: <a href="https://leekduck.com/events/shado
+	w-dialga-in-shadow-raids-december-2026/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:uJgY9I3EXUlAXDtTMjQ_8
+SUMMARY:Mega Falinks in Mega Raids
+DTSTAMP:20261211T213945Z
+DTSTART:20261230T060000
+DTEND:20270105T220000
+DESCRIPTION:Bosses: Mega Falinks\nPotential Shinies: Falinks\, Mega Falinks
+URL:https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pm870.fMEGA.icon.png" alt="Mega Falinks"/>      </div
+	>    </figure>            <figure>      <figcaption><b>Potential Shinies: 
+	</b></figcaption>      <div style="display: flex; justify-content: space-b
+	etween; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asset
+	s/img/pokemon_icons/pm870.s.icon.png" alt="Falinks"/>&nbsp;<img src="https
+	://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png" alt="
+	Mega Falinks"/>      </div>    </figure>      <p>See also: <a href="https:
+	//leekduck.com/events/mega-falinks-in-mega-raids-december-2026/">Leek Duck
+	</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:lJpbTdTXLVHfvbgQ-OHxo
+SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
+	 Battles
+DTSTAMP:20261211T213945Z
+DTSTART:20261230T060000
+DTEND:20270105T220000
+DESCRIPTION:Bosses: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Th
+	erian)\nPotential Shinies: Tornadus (Therian)\, Thundurus (Therian)\, Land
+	orus (Therian)
+URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
+	in-5-star-raid-battles-december-2026/
+CATEGORIES:raid-battles
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Bosses:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_641_12.png" alt="Tornadus (Therian)"/>&n
+	bsp;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_ic
+	on_642_12.png" alt="Thundurus (Therian)"/>&nbsp;<img src="https://cdn.leek
+	duck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png" alt="Landorus (
+	Therian)"/>      </div>    </figure>            <figure>      <figcaption>
+	<b>Potential Shinies: </b></figcaption>      <div style="display: flex; ju
+	stify-content: space-between; flex-wrap: wrap;">        <img src="https://
+	cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png" a
+	lt="Tornadus (Therian)"/>&nbsp;<img src="https://cdn.leekduck.com/assets/i
+	mg/pokemon_icons/pokemon_icon_642_12_shiny.png" alt="Thundurus (Therian)"/
+	>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon
+	_icon_645_12_shiny.png" alt="Landorus (Therian)"/>      </div>    </figure
+	>      <p>See also: <a href="https://leekduck.com/events/tornadus-thunduru
+	s-landorus-therian-formes-in-5-star-raid-battles-december-2026/">Leek Duck
+	</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:azoibJ4pj-naHD17P5GgL
+SUMMARY:Super Mega Raid Day
+DTSTAMP:20261211T213945Z
+DTSTART:20270109T140000
+DTEND:20270109T170000
+URL:https://leekduck.com/events/super-mega-raid-day-january-2027/
+CATEGORIES:raid-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/events-default-img.jpg" alt="Super Mega Raid Day"/><p>See also: <a 
+	href="https://leekduck.com/events/super-mega-raid-day-january-2027/">Leek 
+	Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:fSwPqY-KZfRHIX0ShXKB4
+SUMMARY:Super Mega Raid Day
+DTSTAMP:20261211T213945Z
+DTSTART:20270130T140000
+DTEND:20270130T170000
+URL:https://leekduck.com/events/super-mega-raid-day-january-30-2027/
+CATEGORIES:raid-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/events-default-img.jpg" alt="Super Mega Raid Day"/><p>See also: <a 
+	href="https://leekduck.com/events/super-mega-raid-day-january-30-2027/">Le
+	ek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:gz0A1QhhFX9ZK12SWrhuI
+SUMMARY:Raid Day
+DTSTAMP:20261211T213945Z
+DTSTART:20270213T140000
+DTEND:20270213T170000
+URL:https://leekduck.com/events/raid-day-february-2027/
+CATEGORIES:raid-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:<img src="https://cdn.leekduck.com/assets/img/
+	events/events-default-img.jpg" alt="Raid Day"/><p>See also: <a href="https
+	://leekduck.com/events/raid-day-february-2027/">Leek Duck</a></p>
+END:VEVENT
+END:VCALENDAR
