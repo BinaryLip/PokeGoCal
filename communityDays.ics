@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Community Day Events
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:4n-f-MSVbyEuZNsuBplyK
+SUMMARY:Treecko Community Day Classic
+DTSTAMP:20261219T180049Z
+DTSTART:20270102T140000
+DTEND:20270102T170000
+DESCRIPTION:Spawns: Treecko\nPotential Shinies: Treecko\, Grovyle\, Sceptil
+	e\nBonuses:\n  Increased Spawns\n  3x Catch XP\n  3-hour Incense*\n  1-hou
+	r Lures**\n* Incense activated during the event lasts for three hours. Thi
+	s excludes Daily Adventure Incense.\n** The one-hour Lure Module bonus run
+	s from 2:00 p.m. to 9:00 p.m. local time.
+URL:https://leekduck.com/events/january-communitydayclassic2027/
+CATEGORIES:community-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Spawns:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pokemon_icon_252_00.png" alt="Treecko"/>      </div> 
+	   </figure>            <figure>      <figcaption><b>Potential Shinies: </
+	b></figcaption>      <div style="display: flex; justify-content: space-bet
+	ween; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/
+	img/pokemon_icons/pokemon_icon_252_00_shiny.png" alt="Treecko"/>&nbsp;<img
+	 src="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_0
+	0_shiny.png" alt="Grovyle"/>&nbsp;<img src="https://cdn.leekduck.com/asset
+	s/img/pokemon_icons/pokemon_icon_254_00_shiny.png" alt="Sceptile"/>      <
+	/div>    </figure>            <p><b>Bonuses:</b></p>    <div style="displa
+	y: flex; justify-content: space-between; flex-wrap: wrap;">              <
+	div style="max-width: 100px; text-align: center;">          <figure>      
+	      <img src="https://cdn.leekduck.com/assets/img/events/bonuses/wildgra
+	ss.png" alt="Increased Spawns"/>            <figcaption>Increased Spawns</
+	figcaption>          </figure>        </div>      &nbsp;        <div style
+	="max-width: 100px; text-align: center;">          <figure>            <im
+	g src="https://cdn.leekduck.com/assets/img/events/bonuses/xp.png" alt="3x 
+	Catch XP"/>            <figcaption>3x Catch XP</figcaption>          </fig
+	ure>        </div>      &nbsp;        <div style="max-width: 100px; text-a
+	lign: center;">          <figure>            <img src="https://cdn.leekduc
+	k.com/assets/img/events/bonuses/incense.png" alt="3-hour Incense*"/>      
+	      <figcaption>3-hour Incense*</figcaption>          </figure>        <
+	/div>      &nbsp;        <div style="max-width: 100px; text-align: center;
+	">          <figure>            <img src="https://cdn.leekduck.com/assets/
+	img/events/bonuses/lure.png" alt="1-hour Lures**"/>            <figcaption
+	>1-hour Lures**</figcaption>          </figure>        </div>          </d
+	iv>        <p>* Incense activated during the event lasts for three hours. 
+	This excludes Daily Adventure Incense.</p>&nbsp;<p>** The one-hour Lure Mo
+	dule bonus runs from 2:00 p.m. to 9:00 p.m. local time.</p>    <p>See also
+	: <a href="https://leekduck.com/events/january-communitydayclassic2027/">L
+	eek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:jWfJ_MIt4YPdoUwsOQx1X
+SUMMARY:Charcadet Community Day
+DTSTAMP:20261219T180049Z
+DTSTART:20270116T140000
+DTEND:20270116T170000
+DESCRIPTION:Spawns: Charcadet\nPotential Shinies: Charcadet\, Armarouge\, C
+	eruledge\nBonuses:\n  Increased Spawns\n  3x Catch Stardust\n  2x Catch Ca
+	ndy\n  2x Chance for Trainers level 31 and up to receive Candy XL from cat
+	ching Pokémon\n  3-hour Incense\n  1-hour Lures*\n  One additional Special
+	 Trade for a maximum of two for the day*\n  50% less Stardust for trades*\
+	n* The one-hour Lure Module bonus and both trade bonuses run until <strong
+	>9:00 p.m. local time</strong>.\nThe three-hour Incense bonus excludes Dai
+	ly Adventure Incense. Take a few snapshots during Community Day for a surp
+	rise.
+URL:https://leekduck.com/events/january-communityday2027/
+CATEGORIES:community-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:          <figure>      <figcaption><b>Spawns:
+	 </b></figcaption>      <div style="display: flex; justify-content: space-
+	between; flex-wrap: wrap;">        <img src="https://cdn.leekduck.com/asse
+	ts/img/pokemon_icons/pm935.icon.png" alt="Charcadet"/>      </div>    </fi
+	gure>            <figure>      <figcaption><b>Potential Shinies: </b></fig
+	caption>      <div style="display: flex; justify-content: space-between; f
+	lex-wrap: wrap;">        <img src="https://cdn.leekduck.com/assets/img/pok
+	emon_icons/pm935.s.icon.png" alt="Charcadet"/>&nbsp;<img src="https://cdn.
+	leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png" alt="Armarouge"/>&
+	nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.i
+	con.png" alt="Ceruledge"/>      </div>    </figure>            <p><b>Bonus
+	es:</b></p>    <div style="display: flex; justify-content: space-between; 
+	flex-wrap: wrap;">              <div style="max-width: 100px; text-align: 
+	center;">          <figure>            <img src="https://cdn.leekduck.com/
+	assets/img/events/bonuses/wildgrass.png" alt="Increased Spawns"/>         
+	   <figcaption>Increased Spawns</figcaption>          </figure>        </d
+	iv>      &nbsp;        <div style="max-width: 100px; text-align: center;">
+	          <figure>            <img src="https://cdn.leekduck.com/assets/im
+	g/events/bonuses/stardust3x.png" alt="3x Catch Stardust"/>            <fig
+	caption>3x Catch Stardust</figcaption>          </figure>        </div>   
+	   &nbsp;        <div style="max-width: 100px; text-align: center;">      
+	    <figure>            <img src="https://cdn.leekduck.com/assets/img/even
+	ts/bonuses/candy.png" alt="2x Catch Candy"/>            <figcaption>2x Cat
+	ch Candy</figcaption>          </figure>        </div>      &nbsp;        
+	<div style="max-width: 100px; text-align: center;">          <figure>     
+	       <img src="https://cdn.leekduck.com/assets/img/events/bonuses/candyx
+	l.png" alt="2x Chance for Trainers level 31 and up to receive Candy XL fro
+	m catching Pokémon"/>            <figcaption>2x Chance for Trainers level 
+	31 and up to receive Candy XL from catching Pokémon</figcaption>          
+	</figure>        </div>      &nbsp;        <div style="max-width: 100px; t
+	ext-align: center;">          <figure>            <img src="https://cdn.le
+	ekduck.com/assets/img/events/bonuses/incense.png" alt="3-hour Incense"/>  
+	          <figcaption>3-hour Incense</figcaption>          </figure>      
+	  </div>      &nbsp;        <div style="max-width: 100px; text-align: cent
+	er;">          <figure>            <img src="https://cdn.leekduck.com/asse
+	ts/img/events/bonuses/lure.png" alt="1-hour Lures*"/>            <figcapti
+	on>1-hour Lures*</figcaption>          </figure>        </div>      &nbsp;
+	        <div style="max-width: 100px; text-align: center;">          <figu
+	re>            <img src="https://cdn.leekduck.com/assets/img/events/bonuse
+	s/trade.png" alt="One additional Special Trade for a maximum of two for th
+	e day*"/>            <figcaption>One additional Special Trade for a maximu
+	m of two for the day*</figcaption>          </figure>        </div>      &
+	nbsp;        <div style="max-width: 100px; text-align: center;">          
+	<figure>            <img src="https://cdn.leekduck.com/assets/img/events/b
+	onuses/stardust2x.png" alt="50% less Stardust for trades*"/>            <f
+	igcaption>50% less Stardust for trades*</figcaption>          </figure>   
+	     </div>          </div>        <p>* The one-hour Lure Module bonus and
+	 both trade bonuses run until <strong>9:00 p.m. local time</strong>.</p>&n
+	bsp;<p>The three-hour Incense bonus excludes Daily Adventure Incense. Take
+	 a few snapshots during Community Day for a surprise.</p>    <p>See also: 
+	<a href="https://leekduck.com/events/january-communityday2027/">Leek Duck<
+	/a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:W7e2aHdm_APbJ4qbqjuPA
+SUMMARY:February Community Day
+DTSTAMP:20261219T180049Z
+DTSTART:20270206T140000
+DTEND:20270206T170000
+URL:https://leekduck.com/events/february-communityday2027/
+CATEGORIES:community-day
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR
