@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Spotlight Hour Events
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:yWjAxSV8oYgPtE436qeLi
+SUMMARY:Delibird Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20261224T180000
+DTEND:20261224T190000
+DESCRIPTION:Bonus: 2× Catch XP\nSpawns: Delibird\nPotential Shinies: Delibi
+	rd
+URL:https://leekduck.com/events/pokemonspotlighthour2026-12-24/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Catch XP</h3>          <figure>  
+	    <figcaption><b>Spawns: </b></figcaption>      <div style="display: fle
+	x; justify-content: space-between; flex-wrap: wrap;">        <img src="htt
+	ps://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png" al
+	t="Delibird"/>      </div>    </figure>        <p>Potential Shinies: Delib
+	ird</p>    <p>See also: <a href="https://leekduck.com/events/pokemonspotli
+	ghthour2026-12-24/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:mWFlxTBYQtagM-CDg3EO_
+SUMMARY:Plusle and Minun Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20261231T180000
+DTEND:20261231T190000
+DESCRIPTION:Bonus: 2× Catch Candy\nSpawns: Plusle\, Minun\nPotential Shinie
+	s: Plusle\, Minun
+URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Catch Candy</h3>          <figure
+	>      <figcaption><b>Spawns: </b></figcaption>      <div style="display: 
+	flex; justify-content: space-between; flex-wrap: wrap;">        <img src="
+	https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png"
+	 alt="Plusle"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokemon
+	_icons/pokemon_icon_312_00.png" alt="Minun"/>      </div>    </figure>    
+	    <p>Potential Shinies: Plusle, Minun</p>    <p>See also: <a href="https
+	://leekduck.com/events/pokemonspotlighthour2026-12-31/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:KLVsN6cFlHQR5z5M1jV5Q
+SUMMARY:Machop Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20270107T180000
+DTEND:20270107T190000
+DESCRIPTION:Bonus: 2× Transfer Candy\nSpawns: Machop\nPotential Shinies: Ma
+	chop
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Transfer Candy</h3>          <fig
+	ure>      <figcaption><b>Spawns: </b></figcaption>      <div style="displa
+	y: flex; justify-content: space-between; flex-wrap: wrap;">        <img sr
+	c="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.p
+	ng" alt="Machop"/>      </div>    </figure>        <p>Potential Shinies: M
+	achop</p>    <p>See also: <a href="https://leekduck.com/events/pokemonspot
+	lighthour2027-01-07/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:SE_eLRAXmp8J3YpT1ScfE
+SUMMARY:Shroomish Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20270114T180000
+DTEND:20270114T190000
+DESCRIPTION:Bonus: 2× Catch Stardust\nSpawns: Shroomish\nPotential Shinies:
+	 Shroomish
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Catch Stardust</h3>          <fig
+	ure>      <figcaption><b>Spawns: </b></figcaption>      <div style="displa
+	y: flex; justify-content: space-between; flex-wrap: wrap;">        <img sr
+	c="https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.p
+	ng" alt="Shroomish"/>      </div>    </figure>        <p>Potential Shinies
+	: Shroomish</p>    <p>See also: <a href="https://leekduck.com/events/pokem
+	onspotlighthour2027-01-14/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:KwPJRH7zkc-7GMvrKdXWl
+SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20270121T180000
+DTEND:20270121T190000
+DESCRIPTION:Bonus: 2× Evolution XP\nSpawns: Goldeen\, Remoraid\, Finneon\nP
+	otential Shinies: Goldeen\, Remoraid\, Finneon
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Evolution XP</h3>          <figur
+	e>      <figcaption><b>Spawns: </b></figcaption>      <div style="display:
+	 flex; justify-content: space-between; flex-wrap: wrap;">        <img src=
+	"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png
+	" alt="Goldeen"/>&nbsp;<img src="https://cdn.leekduck.com/assets/img/pokem
+	on_icons/pokemon_icon_223_00.png" alt="Remoraid"/>&nbsp;<img src="https://
+	cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png" alt="Fi
+	nneon"/>      </div>    </figure>        <p>Potential Shinies: Goldeen, Re
+	moraid, Finneon</p>    <p>See also: <a href="https://leekduck.com/events/p
+	okemonspotlighthour2027-01-21/">Leek Duck</a></p>
+END:VEVENT
+BEGIN:VEVENT
+UID:ohd6JViFPSSjWBHykCuzJ
+SUMMARY:Stunky Spotlight Hour
+DTSTAMP:20261223T143738Z
+DTSTART:20270128T180000
+DTEND:20270128T190000
+DESCRIPTION:Bonus: 2× Catch XP\nSpawns: Stunky\nPotential Shinies: Stunky
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
+CATEGORIES:pokemon-spotlight-hour
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-ALT-DESC;FMTTYPE=text/html:      <h3>2× Catch XP</h3>          <figure>  
+	    <figcaption><b>Spawns: </b></figcaption>      <div style="display: fle
+	x; justify-content: space-between; flex-wrap: wrap;">        <img src="htt
+	ps://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png" al
+	t="Stunky"/>      </div>    </figure>        <p>Potential Shinies: Stunky<
+	/p>    <p>See also: <a href="https://leekduck.com/events/pokemonspotlighth
+	our2027-01-28/">Leek Duck</a></p>
+END:VEVENT
+END:VCALENDAR
